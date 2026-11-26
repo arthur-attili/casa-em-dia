@@ -1,0 +1,14 @@
+node_modules
+.env*
+.git
+test-results
+playwright-report
+*.png
+*.zip
+*.tsbuildinfo
+docs
+e2e
+supabase
+README.md
+playwright.config.ts
+src/**/*.test.ts
